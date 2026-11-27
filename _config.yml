@@ -1,0 +1,27 @@
+# ---- Your details: this is the only file you need to edit (plus _data/cv.yml) ----
+name: Evaldo Santos
+role: Senior Full Stack Engineer · Tech Lead
+bio: 15+ years building web products. TypeScript, React and Angular on the front, Node.js and Ruby on Rails on the back. Tech lead at Thoughtworks, working remotely with US and European teams.
+location: Fortaleza, Brazil · Remote
+photo: /assets/img/foto.jpg          # square photo, ~400×400
+cv: /assets/Evaldo_Santos_CV.pdf
+email: evaldojr2@gmail.com
+
+links:
+  - label: LinkedIn
+    icon: linkedin
+    url: https://www.linkedin.com/in/evaldosantos
+  - label: GitHub
+    icon: github
+    url: https://github.com/SEU-USUARIO        # <- fill in
+  - label: Instagram
+    icon: instagram
+    url: https://www.instagram.com/SEU-USUARIO # <- fill in or remove
+
+# ---- Jekyll ----
+url: https://evaldosantos.com
+baseurl: ""
+title: Evaldo Santos
+description: Senior Full Stack Engineer · Tech Lead
+lang: en
+exclude: [README.md, Gemfile, Gemfile.lock]

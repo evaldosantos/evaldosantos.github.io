@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<main class="card" id="main">
+  <img class="photo" src="{{ site.photo | relative_url }}" alt="Photo of {{ site.name }}">
+  <h1>{{ site.name }}</h1>
+  <p class="role">{{ site.role }}</p>
+  <p class="location">{{ site.location }}</p>
+  <p class="bio">{{ site.bio }}</p>
+
+  <nav class="links" aria-label="Contact and social links">
+    {% for link in site.links %}
+      <a href="{{ link.url }}" target="_blank" rel="noopener" aria-label="{{ link.label }} (opens in a new tab)" title="{{ link.label }}">{% include icons/{{ link.icon }}.svg %}</a>
+    {% endfor %}
+    <a href="mailto:{{ site.email }}" aria-label="Send an email to {{ site.email }}" title="Email">{% include icons/email.svg %}</a>
+    <a href="{{ '/cv/' | relative_url }}" aria-label="View résumé" title="Résumé">{% include icons/cv.svg %}</a>
+  </nav>
+</main>

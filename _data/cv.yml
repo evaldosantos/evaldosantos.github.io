@@ -1,0 +1,107 @@
+# Content for the /cv/ page. Edit here; the HTML reads everything from this file.
+
+summary: >
+  Senior full stack engineer with 15+ years building web products, including 5+ years at
+  Thoughtworks delivering for global clients in finance and healthcare. Tech lead on a
+  distributed team across Brazil and the US, and on an internal R&D team of five. Deep in
+  TypeScript, React and Angular, with a backend background in Node.js, Ruby on Rails, PHP,
+  PostgreSQL and Linux. Uses AI daily in the engineering workflow: AI-guided development with
+  Claude Code and GitHub Copilot, and authoring Claude Code skills that automate team workflows.
+  Works in English with US and European teams since 2015.
+
+skills:
+  - group: Frontend
+    items: "TypeScript, JavaScript, React, Redux, Angular (AngularJS to 2+), NgRx, RxJS, Micro Frontends, GraphQL / Apollo Client"
+  - group: Backend & data
+    items: "Node.js, Ruby on Rails, Sinatra, PHP (Laravel, CodeIgniter), REST APIs, PostgreSQL, MongoDB (MongoDB University certified)"
+  - group: Cloud & DevOps
+    items: "AWS, Linux, Docker, Nginx, Apache, Ansible, Vagrant, Jenkins, CI/CD, GitHub Actions"
+  - group: Testing
+    items: "Playwright, Jest, Vitest, React Testing Library, Cypress, RSpec, Jasmine, Karma, TDD"
+  - group: AI tooling
+    items: "Claude Code, GitHub Copilot, prompt engineering, Claude Code skills and agentic dev workflows"
+  - group: Leadership
+    items: "Tech lead, mentoring (6–7 engineers), cross-functional and multi-time-zone teams, Scrum"
+
+experience:
+  - company: Thoughtworks
+    role: Senior Consultant
+    period: May 2021 – Present
+    projects:
+      - name: Large US Healthcare Client
+        bullets:
+          - "Brought AI-guided development into the team's daily work with Claude Code and GitHub Copilot: planning, implementing, testing and reviewing changes with AI agents."
+          - "Built a Claude Code skill that reads nightly GitHub Actions runs, triages Playwright regression failures and re-runs the failing tests locally, plus other reusable skills that encode the team's workflows."
+          - "Owned the end-to-end testing strategy with Playwright, maintaining regression suites and fixing flaky tests to keep releases stable."
+          - "Built React and TypeScript features on a monorepo Micro Frontends platform, integrated with Contentful through GraphQL and Apollo Client."
+          - "Implemented Adobe Analytics data layer integrations so product and marketing teams could track user behavior."
+      - name: Global Investment Research Client
+        role: Tech Lead
+        bullets:
+          - "Tech lead for migrating a legacy financial analysis platform from AngularJS to Angular 2+, coordinating a cross-functional team across Brazil and the US."
+          - "Led complex features end to end, including an Excel-like spreadsheet grid with dynamic formulas, built in Angular and TypeScript on top of C# backend APIs."
+          - "Designed Micro Frontend solutions in Angular that let multiple product teams deploy independently."
+          - "Acted as the team's Angular reference and mentored 6–7 engineers in Brazil and the US on Angular, code quality and testing."
+          - "Built and maintained the script that provisioned the full .NET backend environment for frontend developers, making local setup repeatable."
+      - name: Internal R&D
+        role: Tech Lead
+        bullets:
+          - "Led a team of 5 on an internal initiative exploring low-code and visual development tools to speed up the bootstrapping of new projects."
+
+  - company: Instituto Atlântico
+    role: Software Engineer
+    period: Jun 2020 – May 2021
+    projects:
+      - name: US Fintech Startup
+        bullets:
+          - "Built Node.js integrations with financial systems to automate report generation."
+          - "Deployed and maintained services on AWS."
+          - "Led a cross-functional team migrating a financial analysis frontend to React and Redux."
+          - "Set testing standards with Jest, React Testing Library and Cypress, and mentored the team on React, state management and TDD."
+
+  - company: EPAM Systems
+    role: Software Engineer
+    location: Katowice, Poland
+    period: Jan 2020 – Jun 2020
+    bullets:
+      - "Relocated from Brazil to Poland for this on-site role; the engagement ended early when COVID-19 cut client projects."
+      - "Built web applications for international clients with React and Angular in a cross-functional Scrum team, including NgRx and Redux state layers for large SPAs."
+
+  - company: Instituto Atlântico
+    role: Software Engineer
+    period: Apr 2019 – Jan 2020
+    projects:
+      - name: Global Hardware & Software Client
+        bullets:
+          - "Built React components and Redux modules shared by multiple product teams on a large platform, plus native UWP modules in C#."
+          - "Worked with remote teams in other locations, mostly through async communication."
+
+  - company: Joyjet Digital Space Agency
+    role: Software Engineer
+    period: Jul 2016 – Apr 2019
+    bullets:
+      - "Built and ran backend APIs in Ruby on Rails and Sinatra for several startup products at once (education, retail, HR, delivery)."
+      - "Provisioned Linux servers and deployment pipelines: Nginx, PostgreSQL, Node.js, PM2, Jenkins, Docker, Heroku."
+      - "Delivered full stack features with Angular and React, working directly with international clients in English."
+      - "Tested with RSpec, Jest, Jasmine and Karma."
+
+earlier:
+  - "<strong>Index Digital</strong>, Frontend Developer (Apr 2015 – Jun 2016): maintained the AngularJS app of a London taxi startup, working daily with the UK team in English."
+  - "<strong>Iqnus Tecnologia</strong>, Systems Analyst (Dec 2014 – Apr 2015): built a Rails loan management app consolidating data from multiple banks, with Delayed Job and Capistrano deploys."
+  - "<strong>CDL de Fortaleza</strong>, Software Engineer (Jan 2011 – Nov 2014): built internal systems and portals in PHP and Ruby on Rails, led the migration of legacy PHP apps to Laravel and CodeIgniter, and ran the Linux servers (Apache, Nginx)."
+
+education:
+  - title: "Bachelor's degree, Information Systems / Information Technology"
+    school: Estácio
+    period: 2019 – 2025
+
+certifications:
+  - "<strong>Anthropic:</strong> Claude Code in Action; Claude 101 · preparing for the Claude certification"
+  - "<strong>MongoDB University:</strong> M220JS MongoDB for JavaScript Developers; M320 Data Modeling (2020)"
+  - "<strong>AWS Partner:</strong> Cloud Economics Accreditation · studying for AWS Solutions Architect Associate"
+  - "<strong>DeepLearning.AI:</strong> Generative AI for Everyone"
+  - "<strong>freeCodeCamp:</strong> Front End Libraries; JavaScript Algorithms and Data Structures; Responsive Web Design"
+
+languages:
+  - Portuguese (native)
+  - English (professional working proficiency; daily work with US and UK teams since 2015)
