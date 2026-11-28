@@ -1,7 +1,7 @@
 # ---- Your details: this is the only file you need to edit (plus _data/cv.yml) ----
 name: Evaldo Santos
 role: Senior Full Stack Engineer @ Thoughtworks
-bio: I build and modernize web platforms end to end, from Node.js and Rails services to the React and Angular apps on top of them. 15+ years in software. These days I'm also building AI agents for dev workflows with Claude Code.
+bio: I build and modernize web platforms end to end, from Node.js and Rails services to the React and Angular apps on top of them. 15+ years in software. These days I'm also building AI agents and automations, not just for software teams.
 location: Fortaleza, Brazil · Remote
 photo: ""                            # empty = show initials. To use a photo: /assets/img/foto.jpg (square, ~512×512)
 initials: ES
@@ -24,7 +24,7 @@ url: https://evaldosantos.com
 baseurl: ""
 title: Evaldo Santos
 tagline: Senior Full Stack Engineer @ Thoughtworks
-description: Evaldo Santos is a senior software engineer at Thoughtworks with 15+ years building web platforms with Node.js, Ruby on Rails, React, Angular and TypeScript. These days he is also building AI agents for dev workflows with Claude Code.
+description: Evaldo Santos is a senior software engineer at Thoughtworks with 15+ years building web platforms with Node.js, Ruby on Rails, React, Angular and TypeScript. These days he is also building AI agents and automations, not just for software teams.
 lang: en
 locale: en_US
 
