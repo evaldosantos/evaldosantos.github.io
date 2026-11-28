@@ -4,9 +4,9 @@ en:
   html_lang: en
   home_url: /
   cv_url: /cv/
-  role: Senior Full Stack Engineer · Tech Lead
+  role: Senior Full Stack Engineer @ Thoughtworks
   location: Fortaleza, Brazil · Remote
-  bio: 15+ years building web products with TypeScript, React, Angular, Node.js and Ruby on Rails. Tech lead at Thoughtworks, working remotely with US and European teams, and bringing AI-guided development with Claude Code into the team's daily work.
+  bio: I build and modernize web platforms end to end, from Node.js and Rails services to the React and Angular apps on top of them. 15+ years in software. These days I'm also building AI agents for dev workflows with Claude Code.
   photo_alt: Photo of Evaldo Santos
   links_label: Contact and social links
   new_tab: opens in a new tab
@@ -33,9 +33,9 @@ pt:
   html_lang: pt-BR
   home_url: /pt/
   cv_url: /pt/cv/
-  role: Engenheiro Full Stack Sênior · Tech Lead
+  role: Engenheiro Full Stack Sênior na Thoughtworks
   location: Fortaleza, Brasil · Remoto
-  bio: Mais de 15 anos construindo produtos web com TypeScript, React, Angular, Node.js e Ruby on Rails. Tech lead na Thoughtworks, trabalhando remotamente com times dos EUA e da Europa, e levando o desenvolvimento guiado por IA com Claude Code para o dia a dia do time.
+  bio: Construo e modernizo plataformas web de ponta a ponta, dos serviços em Node.js e Rails às aplicações React e Angular que rodam sobre eles. Mais de 15 anos em software. Hoje, também crio agentes de IA para fluxos de desenvolvimento com Claude Code.
   photo_alt: Foto de Evaldo Santos
   links_label: Contato e redes sociais
   new_tab: abre em uma nova aba
