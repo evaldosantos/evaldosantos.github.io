@@ -3,11 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }} · {{ site.role }}{% endif %}</title>
-  <meta name="description" content="{{ site.bio }}">
-  <meta property="og:title" content="{{ site.name }}">
-  <meta property="og:description" content="{{ site.role }}">
-  <meta property="og:image" content="{{ site.photo | absolute_url }}">
+  {% seo %}
   <script>
     (function () {
       var t; try { t = localStorage.getItem('theme'); } catch (e) {}
@@ -39,5 +35,6 @@
     }
     syncToggle();
   </script>
+  {% include analytics.html %}
 </body>
 </html>

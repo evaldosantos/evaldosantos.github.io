@@ -13,7 +13,7 @@ links:
     url: https://www.linkedin.com/in/evaldosantos
   - label: GitHub
     icon: github
-    url: https://github.com/SEU-USUARIO        # <- fill in
+    url: https://github.com/evaldosantos
   - label: Instagram
     icon: instagram
     url: https://www.instagram.com/SEU-USUARIO # <- fill in or remove
@@ -22,6 +22,27 @@ links:
 url: https://evaldosantos.com
 baseurl: ""
 title: Evaldo Santos
-description: Senior Full Stack Engineer · Tech Lead
+tagline: Senior Full Stack Engineer · Tech Lead
+description: Evaldo Santos is a senior full stack engineer and tech lead with 15+ years of experience in TypeScript, React, Angular, Node.js and Ruby on Rails, based in Fortaleza, Brazil.
 lang: en
+locale: en_US
+
+# ---- SEO (jekyll-seo-tag) ----
+author:
+  name: Evaldo Santos
+image: /assets/img/foto.jpg
+social:
+  name: Evaldo Santos
+  links:
+    - https://www.linkedin.com/in/evaldosantos
+    - https://github.com/evaldosantos
+
+# ---- Analytics ----
+# Cloudflare Web Analytics token (Cloudflare -> Observability -> Analytics -> Web analytics).
+# Leave empty to disable.
+cloudflare_analytics_token: "2805c938cd974ba681bce2a327db3d4e"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 exclude: [README.md, Gemfile, Gemfile.lock]
