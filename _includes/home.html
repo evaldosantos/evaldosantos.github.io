@@ -6,8 +6,6 @@
   <p class="location">{{ t.location }}</p>
   <p class="bio">{{ t.bio }}</p>
 
-  <a class="cv-link" href="{{ t.cv_url | relative_url }}">{% include icons/cv.svg %}<span>{{ t.view_resume }}</span></a>
-
   <nav class="links" aria-label="{{ t.links_label }}">
     {% for link in site.links %}
       <a href="{{ link.url }}" target="_blank" rel="noopener" aria-label="{{ link.label }} ({{ t.new_tab }})" title="{{ link.label }}">{% include icons/{{ link.icon }}.svg %}</a>
