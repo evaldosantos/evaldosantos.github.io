@@ -1,6 +1,6 @@
 {% assign lang = page.lang | default: "en" %}{% assign t = site.data.i18n[lang] %}
 <main class="card" id="main">
-  {% if site.photo != "" %}<img class="photo" src="{{ site.photo | relative_url }}" alt="{{ t.photo_alt }}">{% endif %}
+  {% if site.photo != "" %}<img class="photo" src="{{ site.photo | relative_url }}" alt="{{ t.photo_alt }}">{% else %}<div class="monogram" aria-hidden="true">{{ site.initials }}</div>{% endif %}
   <h1>{{ site.name }}</h1>
   <p class="role">{{ t.role }}</p>
   <p class="location">{{ t.location }}</p>

@@ -3,7 +3,8 @@ name: Evaldo Santos
 role: Senior Full Stack Engineer @ Thoughtworks
 bio: I build and modernize web platforms end to end, from Node.js and Rails services to the React and Angular apps on top of them. 15+ years in software. These days I'm also building AI agents for dev workflows with Claude Code.
 location: Fortaleza, Brazil · Remote
-photo: /assets/img/foto.jpg          # square, ~512×512. Set to "" to hide the photo
+photo: ""                            # empty = show initials. To use a photo: /assets/img/foto.jpg (square, ~512×512)
+initials: ES
 cv: /assets/Evaldo_Santos_CV.pdf
 email: evaldojr2@gmail.com
 
@@ -30,7 +31,7 @@ locale: en_US
 # ---- SEO (jekyll-seo-tag) ----
 author:
   name: Evaldo Santos
-image: /assets/img/foto.jpg
+image: /assets/img/icon-512.png
 social:
   name: Evaldo Santos
   links:
@@ -45,7 +46,7 @@ cloudflare_analytics_token: "2805c938cd974ba681bce2a327db3d4e"
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
-exclude: [README.md, Gemfile, Gemfile.lock]
+exclude: [README.md, Gemfile, Gemfile.lock, assets/img/foto.jpg]
 defaults:
   - scope: { path: "" }
     values: { lang: en }
