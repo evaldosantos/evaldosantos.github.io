@@ -122,6 +122,21 @@ h1 { font-size: 1.6rem; letter-spacing: -0.02em; }
 .links a:hover { color: var(--text); transform: translateY(-2px); }
 .links svg { width: 24px; height: 24px; display: block; }
 
+.cv-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color .15s;
+  margin-bottom: 24px;
+}
+.cv-link svg { width: 15px; height: 15px; }
+.cv-link span { border-bottom: 1px solid var(--line); padding-bottom: 1px; transition: border-color .15s; }
+.cv-link:hover { color: var(--text); }
+.cv-link:hover span { border-color: var(--text); }
+
 .cv {
   display: block;
   padding: 12px;

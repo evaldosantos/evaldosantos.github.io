@@ -3,7 +3,7 @@ name: Evaldo Santos
 role: Senior Full Stack Engineer · Tech Lead
 bio: 15+ years building web products with TypeScript, React, Angular, Node.js and Ruby on Rails. Tech lead at Thoughtworks, working remotely with US and European teams, and bringing AI-guided development with Claude Code into the team's daily work.
 location: Fortaleza, Brazil · Remote
-photo: /assets/img/foto.jpg          # square photo, ~400×400
+photo: /assets/img/foto.jpg          # square, ~512×512. Set to "" to hide the photo
 cv: /assets/Evaldo_Santos_CV.pdf
 email: evaldojr2@gmail.com
 
