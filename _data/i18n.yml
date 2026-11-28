@@ -5,7 +5,7 @@ en:
   home_url: /
   cv_url: /cv/
   role: Senior Full Stack Engineer @ Thoughtworks
-  location: Fortaleza, Brazil · Remote
+  location: "Fortaleza, Brazil (UTC-3) · Remote with US & European teams"
   bio: I build and modernize web platforms end to end, from Node.js and Rails services to the React and Angular apps on top of them. 15+ years in software. These days I'm also building AI agents and automations, not just for software teams.
   photo_alt: Photo of Evaldo Santos
   links_label: Contact and social links
@@ -34,7 +34,7 @@ pt:
   home_url: /pt/
   cv_url: /pt/cv/
   role: Engenheiro Full Stack Sênior na Thoughtworks
-  location: Fortaleza, Brasil · Remoto
+  location: "Fortaleza, Brasil (UTC-3) · Remoto com times dos EUA e da Europa"
   bio: Construo e modernizo plataformas web de ponta a ponta, dos serviços em Node.js e Rails às aplicações React e Angular que rodam sobre eles. Mais de 15 anos em software. Hoje, também crio agentes de IA e automações, não só para times de software.
   photo_alt: Foto de Evaldo Santos
   links_label: Contato e redes sociais
