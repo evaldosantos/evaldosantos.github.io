@@ -50,7 +50,26 @@
 .theme-toggle .sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .sun { display: block; }
 :root[data-theme="dark"] .theme-toggle .moon { display: none; }
-@media print { .theme-toggle { display: none; } }
+.lang-toggle {
+  position: fixed;
+  top: 16px;
+  right: 64px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 10px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  z-index: 10;
+}
+.lang-toggle:hover { border-color: var(--text); }
+@media print { .theme-toggle, .lang-toggle { display: none; } }
 
 * { box-sizing: border-box; margin: 0; }
 

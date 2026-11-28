@@ -46,3 +46,6 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }

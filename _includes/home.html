@@ -1,0 +1,16 @@
+{% assign lang = page.lang | default: "en" %}{% assign t = site.data.i18n[lang] %}
+<main class="card" id="main">
+  <img class="photo" src="{{ site.photo | relative_url }}" alt="{{ t.photo_alt }}">
+  <h1>{{ site.name }}</h1>
+  <p class="role">{{ t.role }}</p>
+  <p class="location">{{ t.location }}</p>
+  <p class="bio">{{ t.bio }}</p>
+
+  <nav class="links" aria-label="{{ t.links_label }}">
+    {% for link in site.links %}
+      <a href="{{ link.url }}" target="_blank" rel="noopener" aria-label="{{ link.label }} ({{ t.new_tab }})" title="{{ link.label }}">{% include icons/{{ link.icon }}.svg %}</a>
+    {% endfor %}
+    <a href="mailto:{{ site.email }}" aria-label="{{ t.email_label }} {{ site.email }}" title="Email">{% include icons/email.svg %}</a>
+    <a href="{{ t.cv_url | relative_url }}" aria-label="{{ t.view_resume }}" title="{{ t.resume }}">{% include icons/cv.svg %}</a>
+  </nav>
+</main>

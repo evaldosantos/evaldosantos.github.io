@@ -1,0 +1,60 @@
+# UI strings per language. Bio/role in English live in _config.yml (used by SEO);
+# the Portuguese versions are here.
+en:
+  html_lang: en
+  home_url: /
+  cv_url: /cv/
+  role: Senior Full Stack Engineer · Tech Lead
+  location: Fortaleza, Brazil · Remote
+  bio: 15+ years building web products with TypeScript, React, Angular, Node.js and Ruby on Rails. Tech lead at Thoughtworks, working remotely with US and European teams, and bringing AI-guided development with Claude Code into the team's daily work.
+  photo_alt: Photo of Evaldo Santos
+  links_label: Contact and social links
+  new_tab: opens in a new tab
+  email_label: Send an email to
+  resume: Résumé
+  view_resume: View résumé
+  back_home: ← Home
+  page_actions: Page actions
+  download_pdf: Download PDF
+  download_pdf_label: Download résumé as PDF
+  summary: Summary
+  skills: Skills
+  experience: Experience
+  earlier_roles: Earlier roles
+  education: Education
+  certifications: Certifications
+  languages: Languages
+  switch_to: PT
+  switch_label: Ver em português
+  switch_hreflang: pt-BR
+  theme_light: Switch to light mode
+  theme_dark: Switch to dark mode
+pt:
+  html_lang: pt-BR
+  home_url: /pt/
+  cv_url: /pt/cv/
+  role: Engenheiro Full Stack Sênior · Tech Lead
+  location: Fortaleza, Brasil · Remoto
+  bio: Mais de 15 anos construindo produtos web com TypeScript, React, Angular, Node.js e Ruby on Rails. Tech lead na Thoughtworks, trabalhando remotamente com times dos EUA e da Europa, e levando o desenvolvimento guiado por IA com Claude Code para o dia a dia do time.
+  photo_alt: Foto de Evaldo Santos
+  links_label: Contato e redes sociais
+  new_tab: abre em uma nova aba
+  email_label: Enviar e-mail para
+  resume: Currículo
+  view_resume: Ver currículo
+  back_home: ← Início
+  page_actions: Ações da página
+  download_pdf: Baixar PDF (em inglês)
+  download_pdf_label: Baixar currículo em PDF, em inglês
+  summary: Resumo
+  skills: Habilidades
+  experience: Experiência
+  earlier_roles: Experiências anteriores
+  education: Formação
+  certifications: Certificações
+  languages: Idiomas
+  switch_to: EN
+  switch_label: View in English
+  switch_hreflang: en
+  theme_light: Mudar para o modo claro
+  theme_dark: Mudar para o modo escuro

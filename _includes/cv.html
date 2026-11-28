@@ -1,0 +1,67 @@
+{% assign lang = page.lang | default: "en" %}{% assign t = site.data.i18n[lang] %}{% if lang == "pt" %}{% assign cv = site.data.cv_pt %}{% else %}{% assign cv = site.data.cv %}{% endif %}
+<main class="cv-page" id="main">
+  <nav class="cv-top" aria-label="{{ t.page_actions }}">
+    <a class="back" href="{{ t.home_url | relative_url }}">{{ t.back_home }}</a>
+    <a class="cv" href="{{ site.cv | relative_url }}" download aria-label="{{ t.download_pdf_label }}">{{ t.download_pdf }}</a>
+  </nav>
+
+  <header class="cv-header">
+    <h1>{{ site.name }}</h1>
+    <p class="role">{{ t.role }} · {{ t.location }}</p>
+    <p class="contacts">
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      {% for link in site.links %} · <a href="{{ link.url }}" target="_blank" rel="noopener" aria-label="{{ link.label }} ({{ t.new_tab }})">{{ link.label }}</a>{% endfor %}
+    </p>
+  </header>
+
+  <section>
+    <h2>{{ t.summary }}</h2>
+    <p>{{ cv.summary }}</p>
+  </section>
+
+  <section>
+    <h2>{{ t.skills }}</h2>
+    <dl class="skills">
+      {% for s in cv.skills %}<dt>{{ s.group }}</dt><dd>{{ s.items }}</dd>{% endfor %}
+    </dl>
+  </section>
+
+  <section>
+    <h2>{{ t.experience }}</h2>
+    {% for job in cv.experience %}
+      <article class="item">
+        <div class="item-head">
+          <h3>{{ job.company }} <span>· {{ job.role }}{% if job.location %} · {{ job.location }}{% endif %}</span></h3>
+          <span class="period">{{ job.period }}</span>
+        </div>
+        {% if job.bullets %}<ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+        {% for p in job.projects %}
+          <h4>{{ p.name }}{% if p.role %} <span>· {{ p.role }}</span>{% endif %}</h4>
+          <ul>{% for b in p.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+        {% endfor %}
+      </article>
+    {% endfor %}
+    <h4>{{ t.earlier_roles }}</h4>
+    <ul>{% for e in cv.earlier %}<li>{{ e }}</li>{% endfor %}</ul>
+  </section>
+
+  <section>
+    <h2>{{ t.education }}</h2>
+    {% for e in cv.education %}
+      <div class="item-head">
+        <h3>{{ e.title }} <span>· {{ e.school }}</span></h3>
+        <span class="period">{{ e.period }}</span>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>{{ t.certifications }}</h2>
+    <ul>{% for c in cv.certifications %}<li>{{ c }}</li>{% endfor %}</ul>
+  </section>
+
+  <section>
+    <h2>{{ t.languages }}</h2>
+    <p>{{ cv.languages | join: " · " }}</p>
+  </section>
+</main>
