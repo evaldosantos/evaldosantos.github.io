@@ -1,7 +1,7 @@
 # ---- Your details: this is the only file you need to edit (plus _data/cv.yml) ----
 name: Evaldo Santos
 role: Senior Full Stack Engineer
-bio: Senior full stack engineer with 15+ years shipping web products. TypeScript, React, Node.js and Angular; frontend architecture and Micro Frontends at Thoughtworks for global finance and healthcare clients; earlier, full stack work in PHP, Rails and a Node.js/MongoDB fintech backend. Based in Fortaleza, Brazil (UTC-3), working with US teams.
+bio: Senior full stack engineer with 15+ years shipping web products. TypeScript, React, Node.js and Angular; frontend architecture and Micro Frontends at Thoughtworks for global finance and healthcare clients; earlier, full stack work in PHP, Rails and a Node.js/MongoDB fintech backend.
 location: "Fortaleza, Brazil (UTC-3) · Remote with US & European teams"
 photo: ""                            # empty = show initials. To use a photo: /assets/img/foto.jpg (square, ~512×512)
 initials: ES
