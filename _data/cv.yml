@@ -1,45 +1,46 @@
 # Content for the /cv/ page. Edit here; the HTML reads everything from this file.
+# Keep in sync with the PDF (assets/Evaldo_Santos_CV.pdf) and _data/cv_pt.yml.
 
 summary: >
-  Senior full stack engineer with 15+ years building web products, including 5+ years at
-  Thoughtworks delivering for global clients in finance and healthcare. Tech lead on a
-  distributed team across Brazil and the US, and on an internal R&D team of five. Deep in
-  TypeScript, React and Angular, with a backend background in Node.js, Ruby on Rails, PHP,
-  PostgreSQL and Linux. Uses AI daily in the engineering workflow: AI-guided development with
-  Claude Code and GitHub Copilot, and authoring Claude Code skills that automate team workflows.
-  Works in English with US and European teams since 2015.
+  Full stack engineer with 15+ years shipping web products. I started as a full stack developer
+  on smaller PHP (Laravel) and Ruby on Rails apps, deploying them to Linux servers myself. In
+  2020–21 I built a MERN product (Node.js, MongoDB, React) for a US fintech, covering
+  authentication, financial data ingestion and third-party integrations. For the last 5+ years at
+  Thoughtworks I specialized in frontend architecture for global finance and healthcare clients,
+  as tech lead of a team spread across Brazil and the US. I use AI daily in engineering work
+  (Claude Code, GitHub Copilot) and built a Claude Code skill that automates a recurring team
+  task. Linux user since 2002; working in English with US and UK teams since 2015.
 
 skills:
+  - group: Backend & data
+    items: "Node.js (Express), Ruby on Rails, Sinatra, authentication (JWT, Devise), PHP (Laravel, CodeIgniter), Python, REST APIs, third-party API integrations, MongoDB (MongoDB University certified), PostgreSQL"
   - group: Frontend
     items: "TypeScript, JavaScript, React, Redux, Angular (AngularJS to 2+), NgRx, RxJS, Micro Frontends, GraphQL / Apollo Client"
-  - group: Backend & data
-    items: "Node.js, Ruby on Rails, Sinatra, PHP (Laravel, CodeIgniter), REST APIs, PostgreSQL, MongoDB (MongoDB University certified)"
   - group: Cloud & DevOps
-    items: "AWS, Linux, Docker, Nginx, Apache, Ansible, Vagrant, Jenkins, CI/CD, GitHub Actions"
+    items: "Linux, Docker, Nginx, Apache, Ansible, Vagrant, Capistrano, Jenkins, CI/CD, GitHub Actions, AWS (studying for Solutions Architect Associate)"
   - group: Testing
     items: "Playwright, Jest, Vitest, React Testing Library, Cypress, RSpec, Jasmine, Karma, TDD"
   - group: AI tooling
-    items: "Claude Code, GitHub Copilot, prompt engineering, Claude Code skills and agentic dev workflows"
+    items: "Claude Code, GitHub Copilot, prompt engineering, writing Claude Code skills"
   - group: Leadership
     items: "Tech lead, mentoring (6–7 engineers), cross-functional and multi-time-zone teams, Scrum"
 
 experience:
   - company: Thoughtworks
-    role: Senior Software Engineer
+    role: Senior Consultant
     period: May 2021 – Present
     projects:
       - name: Large US Healthcare Client
         bullets:
-          - "Brought AI-guided development into the team's daily work with Claude Code and GitHub Copilot: planning, implementing, testing and reviewing changes with AI agents."
-          - "Built a Claude Code skill that reads nightly GitHub Actions runs, triages Playwright regression failures and re-runs the failing tests locally, plus other reusable skills that encode the team's workflows."
+          - "Work daily with AI-guided development (Claude Code, GitHub Copilot) in the team's workflow: planning, implementing, testing and reviewing changes with AI agents."
+          - "Built a Claude Code skill that reads nightly GitHub Actions runs, triages Playwright regression failures and re-runs the failing tests locally."
           - "Owned the end-to-end testing strategy with Playwright, maintaining regression suites and fixing flaky tests to keep releases stable."
           - "Built React and TypeScript features on a monorepo Micro Frontends platform, integrated with Contentful through GraphQL and Apollo Client."
-          - "Implemented Adobe Analytics data layer integrations so product and marketing teams could track user behavior."
-      - name: Global Investment Research Client
-        role: Tech Lead
+      - name: Global Financial Research & Analytics Client
+        role: Tech Lead (~3 years)
         bullets:
-          - "Tech lead for migrating a legacy financial analysis platform from AngularJS to Angular 2+, coordinating a cross-functional team across Brazil and the US."
-          - "Led complex features end to end, including an Excel-like spreadsheet grid with dynamic formulas, built in Angular and TypeScript on top of C# backend APIs."
+          - "Tech lead for migrating a legacy financial analysis platform (lending and company valuation) from AngularJS to Angular 2+, coordinating a cross-functional team across Brazil and the US."
+          - "Worked inside the client's proprietary application framework, building features on top of C# backend APIs, including an Excel-like spreadsheet grid with dynamic formulas."
           - "Designed Micro Frontend solutions in Angular that let multiple product teams deploy independently."
           - "Acted as the team's Angular reference and mentored 6–7 engineers in Brazil and the US on Angular, code quality and testing."
           - "Built and maintained the script that provisioned the full .NET backend environment for frontend developers, making local setup repeatable."
@@ -49,15 +50,17 @@ experience:
           - "Led a team of 5 on an internal initiative exploring low-code and visual development tools to speed up the bootstrapping of new projects."
 
   - company: Instituto Atlântico
-    role: Software Engineer
+    role: Full Stack Engineer
     period: Jun 2020 – May 2021
     projects:
-      - name: US Fintech Startup
+      - name: YC W21 fintech startup
+        role: MERN stack (MongoDB, Express, React, Node.js)
         bullets:
-          - "Built Node.js integrations with financial systems to automate report generation."
-          - "Deployed and maintained services on AWS."
-          - "Led a cross-functional team migrating a financial analysis frontend to React and Redux."
-          - "Set testing standards with Jest, React Testing Library and Cypress, and mentored the team on React, state management and TDD."
+          - "Built JWT-based authentication for the platform's Node.js/Express API and React web app."
+          - "Built the ingestion pipeline for company financial statements, imported from Excel files and from third-party financial platforms, which fed the product's forecasts and provisions."
+          - "Integrated third-party financial platforms into the Node.js API and automated report generation."
+          - "Led a cross-functional team migrating the frontend to React and Redux, and ran production deploys of the frontend and backend through the team's release workflow."
+          - "Set testing standards with Jest, React Testing Library and Cypress, and mentored the team on TDD."
 
   - company: EPAM Systems
     role: Software Engineer
@@ -71,35 +74,43 @@ experience:
     role: Software Engineer
     period: Apr 2019 – Jan 2020
     projects:
-      - name: Global Hardware & Software Client
+      - name: Global PC manufacturer, PC fleet management software
         bullets:
-          - "Built React components and Redux modules shared by multiple product teams on a large platform, plus native UWP modules in C#."
-          - "Worked with remote teams in other locations, mostly through async communication."
+          - "Built a React desktop app and native Universal Windows Platform (UWP) modules in C# for software that managed corporate PC fleets, with Redux modules shared by multiple product teams."
 
   - company: Joyjet Digital Space Agency
-    role: Software Engineer
+    role: Full Stack Engineer
     period: Jul 2016 – Apr 2019
     bullets:
-      - "Built and ran backend APIs in Ruby on Rails and Sinatra for several startup products at once (education, retail, HR, delivery)."
-      - "Provisioned Linux servers and deployment pipelines: Nginx, PostgreSQL, Node.js, PM2, Jenkins, Docker, Heroku."
-      - "Delivered full stack features with Angular and React, working directly with international clients in English."
-      - "Tested with RSpec, Jest, Jasmine and Karma."
+      - "Built full stack web apps for startups and brands (education, retail, HR, delivery): Ruby on Rails and Sinatra backends, including services for a luxury fashion brand's media and in-store kiosk platform, with AngularJS, Angular and React frontends."
+      - "Set up Linux servers and deploys for these apps (Nginx, PostgreSQL, PM2, Jenkins, Docker, Heroku), working directly with international clients in English."
 
 earlier:
   - "<strong>Index Digital</strong>, Frontend Developer (Apr 2015 – Jun 2016): maintained the AngularJS app of a London taxi startup, working daily with the UK team in English."
-  - "<strong>Iqnus Tecnologia</strong>, Systems Analyst (Dec 2014 – Apr 2015): built a Rails loan management app consolidating data from multiple banks, with Delayed Job and Capistrano deploys."
-  - "<strong>CDL de Fortaleza</strong>, Software Engineer (Jan 2011 – Nov 2014): built internal systems and portals in PHP and Ruby on Rails, led the migration of legacy PHP apps to Laravel and CodeIgniter, and ran the Linux servers (Apache, Nginx)."
+  - "<strong>Iqnus Tecnologia</strong>, Systems Analyst (Dec 2014 – Apr 2015): owned a Rails loan management app end to end (frontend, backend and deploys), consolidating data from multiple banks, with Delayed Job and Capistrano."
+  - "<strong>CDL de Fortaleza</strong>, Intern, then Software Engineer (Jan 2011 – Nov 2014): built internal systems and portals in PHP, from plain PHP to Laravel and CodeIgniter, plus Ruby on Rails apps; ran the Linux servers (Apache, Nginx), and created a shared Vagrant setup so the team developed on Windows against the same Linux environment as production."
+  - "<strong>Internships</strong> (2008–2010): Barrio, monitoring Oracle database servers on Linux; Auriga, JavaScript and jQuery frontends plus a small Java Servlets API for AJAX calls."
+
+projects:
+  - name: Blog with microservices
+    url: https://github.com/evaldosantos/blog-with-microservices
+    stack: Node.js, Express, React
+    text: "Posts, comments, moderation and query services that talk through an event bus, with a CQRS-style read model and a React client."
+  - name: Uptime monitor
+    url: https://github.com/evaldosantos/uptime-monitor
+    stack: Node.js, no dependencies
+    text: "REST API in plain Node.js with users, auth tokens, URL checks, background workers that send SMS alerts, and log rotation."
+  - name: Shopping cart
+    url: https://github.com/evaldosantos/shopping-cart-back
+    stack: Express, GraphQL, MongoDB, React, Apollo, Docker
+    text: "Full stack app split into <a href=\"https://github.com/evaldosantos/shopping-cart-back\">backend</a> (Express, GraphQL, MongoDB/Mongoose), <a href=\"https://github.com/evaldosantos/shopping-cart-front\">frontend</a> (React, Apollo, Redux) and <a href=\"https://github.com/evaldosantos/shopping-cart-infra\">infra</a> (Docker Compose runs the whole stack)."
+
+side_project: "<strong>Contarq</strong> (2019, prototype, not released): reporting tool for SysPDV, a point-of-sale system widely used in Ceará. Node.js/Express API reading its Firebird database, Rails admin with Devise, React/Redux dashboard; piloted in one store."
 
 education:
   - title: "Bachelor's degree, Information Systems / Information Technology"
     school: Estácio
     period: 2019 – 2025
-  - title: "Computer Science (coursework, not completed)"
-    school: Unifor
-    period: 2012 – 2018
-  - title: "Computer Engineering (coursework, not completed)"
-    school: CEFET-CE / IFCE
-    period: 2008 – 2012
 
 certifications:
   - "<strong>Anthropic:</strong> Claude Code in Action; Claude 101 · preparing for the Claude certification"
