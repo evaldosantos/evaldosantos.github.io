@@ -4,9 +4,9 @@ en:
   html_lang: en
   home_url: /
   cv_url: /cv/
-  role: Senior Full Stack Engineer & Tech Lead
+  role: Senior Full Stack Engineer
   location: "Fortaleza, Brazil (UTC-3) · Remote with US & European teams"
-  bio: Full stack engineer and tech lead with 15+ years shipping web products, from the database and API to the UI. I started on PHP and Rails backends, built a Node.js platform for a YC-backed fintech, and for the last 5+ years at Thoughtworks have led frontend architecture for global finance and healthcare clients. AI-assisted development with Claude Code is part of my daily work.
+  bio: Senior full stack engineer with 15+ years shipping web products. TypeScript, React, Node.js and Angular; frontend architecture and Micro Frontends at Thoughtworks for global finance and healthcare clients; earlier, full stack work in PHP, Rails and a Node.js/MongoDB fintech backend. Based in Fortaleza, Brazil (UTC-3), working with US teams.
   photo_alt: Photo of Evaldo Santos
   links_label: Contact and social links
   new_tab: opens in a new tab
@@ -35,9 +35,9 @@ pt:
   html_lang: pt-BR
   home_url: /pt/
   cv_url: /pt/cv/
-  role: Engenheiro Full Stack Sênior e Tech Lead
+  role: Engenheiro Full Stack Sênior
   location: "Fortaleza, Brasil (UTC-3) · Remoto com times dos EUA e da Europa"
-  bio: Engenheiro full stack e tech lead com mais de 15 anos entregando produtos web, do banco de dados e da API à interface. Comecei em back-ends PHP e Rails, construí uma plataforma em Node.js para uma fintech da YC e, nos últimos 5+ anos na Thoughtworks, lidero arquitetura frontend para clientes globais de finanças e saúde. Desenvolvimento assistido por IA com Claude Code faz parte do meu dia a dia.
+  bio: Engenheiro full stack sênior com mais de 15 anos entregando produtos web. TypeScript, React, Node.js e Angular; arquitetura frontend e Micro Frontends na Thoughtworks para clientes globais de finanças e saúde; antes, trabalho full stack com PHP, Rails e o back-end Node.js/MongoDB de uma fintech. Moro em Fortaleza (UTC-3) e trabalho com times dos EUA.
   photo_alt: Foto de Evaldo Santos
   links_label: Contato e redes sociais
   new_tab: abre em uma nova aba
