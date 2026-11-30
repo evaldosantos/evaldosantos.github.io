@@ -6,7 +6,8 @@ summary: >
   servidores Linux. Em 2020–21 construí um produto MERN (Node.js, MongoDB, React) para uma fintech
   dos EUA, cobrindo autenticação, ingestão de dados financeiros e integrações com terceiros. Nos
   últimos 5+ anos na Thoughtworks me especializei em arquitetura frontend para clientes globais
-  de finanças e saúde, como tech lead de um time distribuído entre Brasil e EUA. Uso IA todo dia
+  de finanças e saúde; desde o fim de 2023 sou o único engenheiro baseado no Brasil num time de
+  saúde dos EUA. Uso IA todo dia
   na engenharia (Claude Code, GitHub Copilot) e criei uma skill do Claude Code que automatiza uma
   tarefa recorrente do time. Uso Linux desde 2002; trabalho em inglês com times dos EUA e do Reino
   Unido desde 2015.
@@ -22,8 +23,8 @@ skills:
     items: "Playwright, Jest, Vitest, React Testing Library, Cypress, RSpec, Jasmine, Karma, TDD"
   - group: Ferramentas de IA
     items: "Claude Code, GitHub Copilot, engenharia de prompt, criação de skills do Claude Code"
-  - group: Liderança
-    items: "Tech lead, mentoria (6–7 engenheiros), times multidisciplinares e em vários fusos horários, Scrum"
+  - group: Forma de trabalho
+    items: "Times distribuídos e em vários fusos horários, mentoria (6–7 engenheiros), ex-tech lead, Scrum, TDD, code review"
 
 experience:
   - company: Thoughtworks
@@ -31,6 +32,7 @@ experience:
     period: mai 2021 – atual
     projects:
       - name: Grande cliente de saúde dos EUA
+        role: desde o fim de 2023, único engenheiro baseado no Brasil no time
         bullets:
           - "Trabalho diariamente com desenvolvimento guiado por IA (Claude Code, GitHub Copilot) no fluxo do time: planejar, implementar, testar e revisar mudanças com agentes de IA."
           - "Criei uma skill do Claude Code que lê as execuções noturnas do GitHub Actions, faz a triagem das falhas de regressão do Playwright e roda localmente os testes que falharam."

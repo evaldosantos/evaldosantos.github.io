@@ -6,8 +6,8 @@ summary: >
   on smaller PHP (Laravel) and Ruby on Rails apps, deploying them to Linux servers myself. In
   2020–21 I built a MERN product (Node.js, MongoDB, React) for a US fintech, covering
   authentication, financial data ingestion and third-party integrations. For the last 5+ years at
-  Thoughtworks I specialized in frontend architecture for global finance and healthcare clients,
-  as tech lead of a team spread across Brazil and the US. I use AI daily in engineering work
+  Thoughtworks I specialized in frontend architecture for global finance and healthcare clients;
+  since late 2023 I have been the only Brazil-based engineer on a US healthcare team. I use AI daily in engineering work
   (Claude Code, GitHub Copilot) and built a Claude Code skill that automates a recurring team
   task. Linux user since 2002; working in English with US and UK teams since 2015.
 
@@ -22,8 +22,8 @@ skills:
     items: "Playwright, Jest, Vitest, React Testing Library, Cypress, RSpec, Jasmine, Karma, TDD"
   - group: AI tooling
     items: "Claude Code, GitHub Copilot, prompt engineering, writing Claude Code skills"
-  - group: Leadership
-    items: "Tech lead, mentoring (6–7 engineers), cross-functional and multi-time-zone teams, Scrum"
+  - group: Ways of working
+    items: "Distributed and multi-time-zone teams, mentoring (6–7 engineers), past tech lead, Scrum, TDD, code review"
 
 experience:
   - company: Thoughtworks
@@ -31,6 +31,7 @@ experience:
     period: May 2021 – Present
     projects:
       - name: Large US Healthcare Client
+        role: since late 2023, only Brazil-based engineer on the team
         bullets:
           - "Work daily with AI-guided development (Claude Code, GitHub Copilot) in the team's workflow: planning, implementing, testing and reviewing changes with AI agents."
           - "Built a Claude Code skill that reads nightly GitHub Actions runs, triages Playwright regression failures and re-runs the failing tests locally."
