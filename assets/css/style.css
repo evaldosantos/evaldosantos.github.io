@@ -215,3 +215,7 @@ h1 { font-size: 1.6rem; letter-spacing: -0.02em; }
   .skills { grid-template-columns: 1fr; gap: 0; }
   .skills dd { margin-bottom: 8px; }
 }
+
+.cv-page .projects .stack { color: var(--muted); }
+.cv-page .projects li + li { margin-top: .5rem; }
+.cv-page .projects a { color: var(--text); }

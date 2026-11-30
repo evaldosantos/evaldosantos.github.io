@@ -91,6 +91,20 @@ earlier:
   - "<strong>CDL de Fortaleza</strong>, Estagiário, depois Engenheiro de Software (jan 2011 – nov 2014): desenvolvi sistemas internos e portais em PHP, do PHP puro ao Laravel e CodeIgniter, além de apps em Ruby on Rails; administrei os servidores Linux (Apache, Nginx) e criei um setup Vagrant compartilhado para o time desenvolver no Windows contra o mesmo ambiente Linux da produção."
   - "<strong>Estágios</strong> (2008–2010): Barrio, monitoramento de servidores de banco Oracle em Linux; Auriga, frontends em JavaScript e jQuery e uma pequena API em Java Servlets para chamadas AJAX."
 
+projects:
+  - name: Blog com microsserviços
+    url: https://github.com/evaldosantos/blog-with-microservices
+    stack: Node.js, Express, React
+    text: "Serviços de posts, comentários, moderação e consulta que se comunicam por um event bus, com um modelo de leitura no estilo CQRS e um cliente em React."
+  - name: Monitor de uptime
+    url: https://github.com/evaldosantos/uptime-monitor
+    stack: Node.js, sem dependências
+    text: "API REST em Node.js puro com usuários, tokens de autenticação, checagem de URLs, workers em segundo plano que enviam alertas por SMS e rotação de logs."
+  - name: Carrinho de compras
+    url: https://github.com/evaldosantos/shopping-cart-back
+    stack: Express, GraphQL, MongoDB, React, Apollo, Docker
+    text: "App full stack dividido em <a href=\"https://github.com/evaldosantos/shopping-cart-back\">back-end</a> (Express, GraphQL, MongoDB/Mongoose), <a href=\"https://github.com/evaldosantos/shopping-cart-front\">frontend</a> (React, Apollo, Redux) e <a href=\"https://github.com/evaldosantos/shopping-cart-infra\">infra</a> (Docker Compose sobe toda a stack)."
+
 side_project: "<strong>Contarq</strong> (2019, protótipo, não lançado): ferramenta de relatórios para o SysPDV, sistema de ponto de venda muito usado no Ceará. API Node.js/Express lendo o banco Firebird, admin em Rails com Devise, dashboard em React/Redux; piloto em uma loja."
 
 education:

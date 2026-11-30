@@ -91,6 +91,20 @@ earlier:
   - "<strong>CDL de Fortaleza</strong>, Intern, then Software Engineer (Jan 2011 – Nov 2014): built internal systems and portals in PHP, from plain PHP to Laravel and CodeIgniter, plus Ruby on Rails apps; ran the Linux servers (Apache, Nginx), and created a shared Vagrant setup so the team developed on Windows against the same Linux environment as production."
   - "<strong>Internships</strong> (2008–2010): Barrio, monitoring Oracle database servers on Linux; Auriga, JavaScript and jQuery frontends plus a small Java Servlets API for AJAX calls."
 
+projects:
+  - name: Blog with microservices
+    url: https://github.com/evaldosantos/blog-with-microservices
+    stack: Node.js, Express, React
+    text: "Posts, comments, moderation and query services that talk through an event bus, with a CQRS-style read model and a React client."
+  - name: Uptime monitor
+    url: https://github.com/evaldosantos/uptime-monitor
+    stack: Node.js, no dependencies
+    text: "REST API in plain Node.js with users, auth tokens, URL checks, background workers that send SMS alerts, and log rotation."
+  - name: Shopping cart
+    url: https://github.com/evaldosantos/shopping-cart-back
+    stack: Express, GraphQL, MongoDB, React, Apollo, Docker
+    text: "Full stack app split into <a href=\"https://github.com/evaldosantos/shopping-cart-back\">backend</a> (Express, GraphQL, MongoDB/Mongoose), <a href=\"https://github.com/evaldosantos/shopping-cart-front\">frontend</a> (React, Apollo, Redux) and <a href=\"https://github.com/evaldosantos/shopping-cart-infra\">infra</a> (Docker Compose runs the whole stack)."
+
 side_project: "<strong>Contarq</strong> (2019, prototype, not released): reporting tool for SysPDV, a point-of-sale system widely used in Ceará. Node.js/Express API reading its Firebird database, Rails admin with Devise, React/Redux dashboard; piloted in one store."
 
 education:

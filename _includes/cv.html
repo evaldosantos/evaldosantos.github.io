@@ -45,6 +45,11 @@
     <ul>{% for e in cv.earlier %}<li>{{ e }}</li>{% endfor %}</ul>
   </section>
 
+  {% if cv.projects %}<section>
+    <h2>{{ t.projects }}</h2>
+    <ul class="projects">{% for pr in cv.projects %}<li><a href="{{ pr.url }}" target="_blank" rel="noopener"><strong>{{ pr.name }}</strong></a> <span class="stack">· {{ pr.stack }}</span><br>{{ pr.text }}</li>{% endfor %}</ul>
+  </section>{% endif %}
+
   {% if cv.side_project %}<section>
     <h2>{{ t.side_project }}</h2>
     <p>{{ cv.side_project }}</p>
