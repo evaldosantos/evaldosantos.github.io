@@ -1,105 +1,102 @@
 # Versão em português da página /pt/cv/. Mantenha em sincronia com _data/cv.yml.
 
 summary: >
-  Engenheiro full stack sênior com mais de 15 anos construindo produtos web, incluindo mais de
-  5 anos na Thoughtworks atendendo clientes globais de finanças e saúde. Tech lead de um time
-  distribuído entre Brasil e EUA, e de um time interno de P&D com cinco pessoas. Domínio de
-  TypeScript, React e Angular, com experiência em back-end com Node.js, Ruby on Rails, PHP,
-  PostgreSQL e Linux. Usa IA no dia a dia da engenharia: desenvolvimento guiado por IA com
-  Claude Code e GitHub Copilot, e criação de skills do Claude Code que automatizam fluxos do time.
-  Trabalha em inglês com times dos EUA e da Europa desde 2015.
+  Engenheiro full stack com mais de 15 anos entregando produtos web. Comecei como desenvolvedor
+  full stack em apps menores em PHP (Laravel) e Ruby on Rails, fazendo eu mesmo o deploy em
+  servidores Linux. Em 2020–21 construí um produto MERN (Node.js, MongoDB, React) para uma fintech
+  dos EUA, cobrindo autenticação, ingestão de dados financeiros e integrações com terceiros. Nos
+  últimos 5+ anos na Thoughtworks me especializei em arquitetura frontend para clientes globais
+  de finanças e saúde, como tech lead de um time distribuído entre Brasil e EUA. Uso IA todo dia
+  na engenharia (Claude Code, GitHub Copilot) e criei uma skill do Claude Code que automatiza uma
+  tarefa recorrente do time. Uso Linux desde 2002; trabalho em inglês com times dos EUA e do Reino
+  Unido desde 2015.
 
 skills:
+  - group: Back-end e dados
+    items: "Node.js (Express), Ruby on Rails, Sinatra, autenticação (JWT, Devise), PHP (Laravel, CodeIgniter), Python, APIs REST, integrações com APIs de terceiros, MongoDB (certificado pela MongoDB University), PostgreSQL"
   - group: Frontend
     items: "TypeScript, JavaScript, React, Redux, Angular (AngularJS ao 2+), NgRx, RxJS, Micro Frontends, GraphQL / Apollo Client"
-  - group: Back-end e dados
-    items: "Node.js, Ruby on Rails, Sinatra, PHP (Laravel, CodeIgniter), APIs REST, PostgreSQL, MongoDB (certificado pela MongoDB University)"
   - group: Cloud e DevOps
-    items: "AWS, Linux, Docker, Nginx, Apache, Ansible, Vagrant, Jenkins, CI/CD, GitHub Actions"
+    items: "Linux, Docker, Nginx, Apache, Ansible, Vagrant, Capistrano, Jenkins, CI/CD, GitHub Actions, AWS (estudando para o Solutions Architect Associate)"
   - group: Testes
     items: "Playwright, Jest, Vitest, React Testing Library, Cypress, RSpec, Jasmine, Karma, TDD"
   - group: Ferramentas de IA
-    items: "Claude Code, GitHub Copilot, engenharia de prompt, skills do Claude Code e fluxos de desenvolvimento com agentes"
+    items: "Claude Code, GitHub Copilot, engenharia de prompt, criação de skills do Claude Code"
   - group: Liderança
     items: "Tech lead, mentoria (6–7 engenheiros), times multidisciplinares e em vários fusos horários, Scrum"
 
 experience:
   - company: Thoughtworks
-    role: Engenheiro de Software Sênior
+    role: Senior Consultant
     period: mai 2021 – atual
     projects:
       - name: Grande cliente de saúde dos EUA
         bullets:
-          - "Trouxe o desenvolvimento guiado por IA para o dia a dia do time com Claude Code e GitHub Copilot: planejar, implementar, testar e revisar mudanças com agentes de IA."
-          - "Criou uma skill do Claude Code que lê as execuções noturnas do GitHub Actions, faz a triagem das falhas de regressão do Playwright e roda localmente os testes que falharam, além de outras skills reutilizáveis que registram os fluxos do time."
+          - "Trabalho diariamente com desenvolvimento guiado por IA (Claude Code, GitHub Copilot) no fluxo do time: planejar, implementar, testar e revisar mudanças com agentes de IA."
+          - "Criei uma skill do Claude Code que lê as execuções noturnas do GitHub Actions, faz a triagem das falhas de regressão do Playwright e roda localmente os testes que falharam."
           - "Responsável pela estratégia de testes end-to-end com Playwright, mantendo as suítes de regressão e corrigindo testes instáveis para manter as entregas estáveis."
-          - "Desenvolveu funcionalidades em React e TypeScript numa plataforma de Micro Frontends em monorepo, integrada ao Contentful via GraphQL e Apollo Client."
-          - "Implementou integrações de data layer com o Adobe Analytics para que os times de produto e marketing acompanhassem o comportamento dos usuários."
-      - name: Cliente global de pesquisa de investimentos
-        role: Tech Lead
+          - "Desenvolvi funcionalidades em React e TypeScript numa plataforma de Micro Frontends em monorepo, integrada ao Contentful via GraphQL e Apollo Client."
+      - name: Cliente global de pesquisa e análise financeira
+        role: Tech Lead (~3 anos)
         bullets:
-          - "Tech lead na migração de uma plataforma legada de análise financeira de AngularJS para Angular 2+, coordenando um time multidisciplinar entre Brasil e EUA."
-          - "Liderou funcionalidades complexas de ponta a ponta, incluindo uma grade estilo Excel com fórmulas dinâmicas, feita em Angular e TypeScript sobre APIs em C#."
-          - "Projetou soluções de Micro Frontends em Angular que permitiram a vários times de produto fazer deploys independentes."
-          - "Foi a referência de Angular do time e mentorou 6–7 engenheiros no Brasil e nos EUA em Angular, qualidade de código e testes."
-          - "Criou e manteve o script que provisionava todo o ambiente back-end .NET para os desenvolvedores frontend, tornando o setup local reproduzível."
+          - "Tech lead na migração de uma plataforma legada de análise financeira (crédito e valuation de empresas) de AngularJS para Angular 2+, coordenando um time multidisciplinar entre Brasil e EUA."
+          - "Trabalhei dentro do framework proprietário do cliente, construindo funcionalidades sobre APIs back-end em C#, incluindo uma grade estilo Excel com fórmulas dinâmicas."
+          - "Projetei soluções de Micro Frontends em Angular que permitiram a vários times de produto fazer deploys independentes."
+          - "Fui a referência de Angular do time e mentorei 6–7 engenheiros no Brasil e nos EUA em Angular, qualidade de código e testes."
+          - "Criei e mantive o script que provisionava todo o ambiente back-end .NET para os desenvolvedores frontend, tornando o setup local reproduzível."
       - name: P&D interno
         role: Tech Lead
         bullets:
-          - "Liderou um time de 5 pessoas numa iniciativa interna explorando ferramentas low-code e de desenvolvimento visual para acelerar o início de novos projetos."
+          - "Liderei um time de 5 pessoas numa iniciativa interna explorando ferramentas low-code e de desenvolvimento visual para acelerar o início de novos projetos."
 
   - company: Instituto Atlântico
-    role: Engenheiro de Software
+    role: Engenheiro Full Stack
     period: jun 2020 – mai 2021
     projects:
-      - name: Startup de fintech dos EUA
+      - name: Startup de fintech da YC (W21)
+        role: Stack MERN (MongoDB, Express, React, Node.js)
         bullets:
-          - "Desenvolveu integrações em Node.js com sistemas financeiros para automatizar a geração de relatórios."
-          - "Fez o deploy e a manutenção de serviços na AWS."
-          - "Liderou um time multidisciplinar na migração do frontend de uma ferramenta de análise financeira para React e Redux."
-          - "Definiu padrões de testes com Jest, React Testing Library e Cypress, e mentorou o time em React, gerenciamento de estado e TDD."
+          - "Construí a autenticação com JWT da API Node.js/Express e do app web em React."
+          - "Construí o pipeline de ingestão de demonstrações financeiras de empresas, importadas de arquivos Excel e de plataformas financeiras de terceiros, que alimentava as projeções e provisões do produto."
+          - "Integrei plataformas financeiras de terceiros à API Node.js e automatizei a geração de relatórios."
+          - "Liderei um time multidisciplinar na migração do frontend para React e Redux, e fiz os deploys de produção do frontend e do back-end pelo fluxo de release do time."
+          - "Defini padrões de testes com Jest, React Testing Library e Cypress, e mentorei o time em TDD."
 
   - company: EPAM Systems
     role: Engenheiro de Software
     location: Katowice, Polônia
     period: jan 2020 – jun 2020
     bullets:
-      - "Mudou-se do Brasil para a Polônia para essa vaga presencial; o projeto terminou antes do previsto quando a COVID-19 cortou projetos de clientes."
-      - "Desenvolveu aplicações web para clientes internacionais com React e Angular num time Scrum multidisciplinar, incluindo camadas de estado com NgRx e Redux para SPAs grandes."
+      - "Me mudei do Brasil para a Polônia para essa vaga presencial; o projeto terminou antes do previsto quando a COVID-19 cortou projetos de clientes."
+      - "Desenvolvi aplicações web para clientes internacionais com React e Angular num time Scrum multidisciplinar, incluindo camadas de estado com NgRx e Redux para SPAs grandes."
 
   - company: Instituto Atlântico
     role: Engenheiro de Software
     period: abr 2019 – jan 2020
     projects:
-      - name: Cliente global de hardware e software
+      - name: Fabricante global de PCs, software de gestão de frotas de PCs
         bullets:
-          - "Desenvolveu componentes React e módulos Redux compartilhados por vários times de produto numa plataforma grande, além de módulos nativos UWP em C#."
-          - "Trabalhou com times remotos em outras localidades, principalmente por comunicação assíncrona."
+          - "Construí um app desktop em React e módulos nativos Universal Windows Platform (UWP) em C# para um software de gestão de frotas de PCs corporativos, com módulos Redux compartilhados por vários times de produto."
 
   - company: Joyjet Digital Space Agency
-    role: Engenheiro de Software
+    role: Engenheiro Full Stack
     period: jul 2016 – abr 2019
     bullets:
-      - "Desenvolveu e manteve APIs back-end em Ruby on Rails e Sinatra para vários produtos de startups ao mesmo tempo (educação, varejo, RH, delivery)."
-      - "Provisionou servidores Linux e pipelines de deploy: Nginx, PostgreSQL, Node.js, PM2, Jenkins, Docker, Heroku."
-      - "Entregou funcionalidades full stack com Angular e React, trabalhando direto com clientes internacionais em inglês."
-      - "Testes com RSpec, Jest, Jasmine e Karma."
+      - "Construí apps web full stack para startups e marcas (educação, varejo, RH, delivery): back-ends em Ruby on Rails e Sinatra, incluindo serviços para a plataforma de mídia e quiosques em loja de uma marca de moda de luxo, com frontends em AngularJS, Angular e React."
+      - "Configurei servidores Linux e deploys desses apps (Nginx, PostgreSQL, PM2, Jenkins, Docker, Heroku), trabalhando direto com clientes internacionais em inglês."
 
 earlier:
-  - "<strong>Index Digital</strong>, Desenvolvedor Frontend (abr 2015 – jun 2016): manteve o app AngularJS de uma startup de táxi de Londres, trabalhando diariamente em inglês com o time do Reino Unido."
-  - "<strong>Iqnus Tecnologia</strong>, Analista de Sistemas (dez 2014 – abr 2015): desenvolveu um app em Rails de gestão de empréstimos que consolidava dados de vários bancos, com Delayed Job e deploys via Capistrano."
-  - "<strong>CDL de Fortaleza</strong>, Engenheiro de Software (jan 2011 – nov 2014): desenvolveu sistemas internos e portais em PHP e Ruby on Rails, liderou a migração de apps PHP legados para Laravel e CodeIgniter, e administrou os servidores Linux (Apache, Nginx)."
+  - "<strong>Index Digital</strong>, Desenvolvedor Frontend (abr 2015 – jun 2016): mantive o app AngularJS de uma startup de táxi de Londres, trabalhando diariamente em inglês com o time do Reino Unido."
+  - "<strong>Iqnus Tecnologia</strong>, Analista de Sistemas (dez 2014 – abr 2015): fui responsável de ponta a ponta (frontend, back-end e deploys) por um app Rails de gestão de empréstimos que consolidava dados de vários bancos, com Delayed Job e Capistrano."
+  - "<strong>CDL de Fortaleza</strong>, Estagiário, depois Engenheiro de Software (jan 2011 – nov 2014): desenvolvi sistemas internos e portais em PHP, do PHP puro ao Laravel e CodeIgniter, além de apps em Ruby on Rails; administrei os servidores Linux (Apache, Nginx) e criei um setup Vagrant compartilhado para o time desenvolver no Windows contra o mesmo ambiente Linux da produção."
+  - "<strong>Estágios</strong> (2008–2010): Barrio, monitoramento de servidores de banco Oracle em Linux; Auriga, frontends em JavaScript e jQuery e uma pequena API em Java Servlets para chamadas AJAX."
+
+side_project: "<strong>Contarq</strong> (2019, protótipo, não lançado): ferramenta de relatórios para o SysPDV, sistema de ponto de venda muito usado no Ceará. API Node.js/Express lendo o banco Firebird, admin em Rails com Devise, dashboard em React/Redux; piloto em uma loja."
 
 education:
   - title: "Bacharelado em Sistemas de Informação / Tecnologia da Informação"
     school: Estácio
     period: 2019 – 2025
-  - title: "Ciência da Computação (não concluído)"
-    school: Unifor
-    period: 2012 – 2018
-  - title: "Engenharia de Computação (não concluído)"
-    school: CEFET-CE / IFCE
-    period: 2008 – 2012
 
 certifications:
   - "<strong>Anthropic:</strong> Claude Code in Action; Claude 101 · em preparação para a certificação Claude"

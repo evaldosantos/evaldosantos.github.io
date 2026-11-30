@@ -4,9 +4,9 @@ en:
   html_lang: en
   home_url: /
   cv_url: /cv/
-  role: Senior Full Stack Engineer @ Thoughtworks
+  role: Senior Full Stack Engineer & Tech Lead
   location: "Fortaleza, Brazil (UTC-3) · Remote with US & European teams"
-  bio: I build and modernize web platforms end to end, from Node.js and Rails services to the React and Angular apps on top of them. 15+ years in software. These days I'm also building AI agents and automations, not just for software teams.
+  bio: Full stack engineer and tech lead with 15+ years shipping web products, from the database and API to the UI. I started on PHP and Rails backends, built a Node.js platform for a YC-backed fintech, and for the last 5+ years at Thoughtworks have led frontend architecture for global finance and healthcare clients. AI-assisted development with Claude Code is part of my daily work.
   photo_alt: Photo of Evaldo Santos
   links_label: Contact and social links
   new_tab: opens in a new tab
@@ -21,6 +21,7 @@ en:
   skills: Skills
   experience: Experience
   earlier_roles: Earlier roles
+  side_project: Side project
   education: Education
   certifications: Certifications
   languages: Languages
@@ -33,9 +34,9 @@ pt:
   html_lang: pt-BR
   home_url: /pt/
   cv_url: /pt/cv/
-  role: Engenheiro Full Stack Sênior na Thoughtworks
+  role: Engenheiro Full Stack Sênior e Tech Lead
   location: "Fortaleza, Brasil (UTC-3) · Remoto com times dos EUA e da Europa"
-  bio: Construo e modernizo plataformas web de ponta a ponta, dos serviços em Node.js e Rails às aplicações React e Angular que rodam sobre eles. Mais de 15 anos em software. Hoje, também crio agentes de IA e automações, não só para times de software.
+  bio: Engenheiro full stack e tech lead com mais de 15 anos entregando produtos web, do banco de dados e da API à interface. Comecei em back-ends PHP e Rails, construí uma plataforma em Node.js para uma fintech da YC e, nos últimos 5+ anos na Thoughtworks, lidero arquitetura frontend para clientes globais de finanças e saúde. Desenvolvimento assistido por IA com Claude Code faz parte do meu dia a dia.
   photo_alt: Foto de Evaldo Santos
   links_label: Contato e redes sociais
   new_tab: abre em uma nova aba
@@ -50,6 +51,7 @@ pt:
   skills: Habilidades
   experience: Experiência
   earlier_roles: Experiências anteriores
+  side_project: Projeto pessoal
   education: Formação
   certifications: Certificações
   languages: Idiomas
